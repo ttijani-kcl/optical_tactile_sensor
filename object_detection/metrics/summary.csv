@@ -1,0 +1,6 @@
+sensor,best_accuracy,avg_accuracy
+clear_identification_dataset,0.9985,0.9924
+dense_ink_identification_dataset,1.0000,0.9985
+gray_lines_identification_dataset,1.0000,0.9995
+gray_squares_6_by_8_identification_dataset,0.9994,0.9934
+green_circles_9_by_12_identification_dataset,0.9997,0.9991

@@ -1,0 +1,12 @@
+                   precision    recall  f1-score   support
+
+             foam       0.99      0.88      0.93       250
+        knit_polo       0.70      0.96      0.81       250
+micro_fiber_towel       0.92      0.50      0.64       250
+    running_shirt       0.88      0.99      0.93       250
+         scrubber       0.98      0.87      0.92       250
+       wash_towel       0.80      0.95      0.87       250
+
+         accuracy                           0.86      1500
+        macro avg       0.88      0.86      0.85      1500
+     weighted avg       0.88      0.86      0.85      1500
